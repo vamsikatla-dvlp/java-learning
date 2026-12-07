@@ -1,1 +1,10 @@
+public class Methods {
+static void printSum(int a , int b) {
+int sum = a + b;
+System.out.println("Sum:" + sum);
+}
 
+static void main() {
+printSum(10,90);
+}
+}
